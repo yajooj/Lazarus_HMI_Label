@@ -1,3 +1,3 @@
 # Lazarus_HMI_Label
 
-I embedded a numeric keyboard inside a label — a few clicks and boom, it turns into a component.
+I embedded a numeric keypad inside a label — a few clicks and boom, it turns into a component.
