@@ -1,0 +1,20 @@
+# Lazarus / Free Pascal build output
+lib/
+backup/
+*.o
+*.ppu
+*.a
+*.compiled
+*.rst
+*.dbg
+*.exe
+*.dll
+*.so
+*.dylib
+*.res
+*.rsj
+
+# Personal IDE session files
+*.lps
+*.bak
+*~
